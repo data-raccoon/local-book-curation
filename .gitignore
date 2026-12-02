@@ -1,0 +1,14 @@
+# Persönliche Daten — niemals committen
+user/
+examples/data/working/
+examples/data/inventory.csv
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Betriebssystem
+Thumbs.db
+.DS_Store
