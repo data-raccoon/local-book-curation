@@ -1,0 +1,17 @@
+{
+  "shelf_groups": [
+    {
+      "title": "Beispielregal",
+      "compartments": [
+        "Beispielregal - top",
+        "Beispielregal - bot"
+      ]
+    }
+  ],
+  "other_locations": [],
+  "photo_shelf_map": {
+    "fotos/beispiel.jpg": "Beispielregal - top"
+  },
+  "api_key_file": "mistral_api_key.txt",
+  "model": "mistral-medium-3.5"
+}
